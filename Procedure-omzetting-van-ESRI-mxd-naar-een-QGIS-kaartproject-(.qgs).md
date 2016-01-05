@@ -48,7 +48,7 @@ Als je beschikt over een SLD bestand voor je layout, bijvoorbeeld voor de layout
 
 Kies als type legende-bestand SLD en kies de .sld van je laag. De layout van de laag zal worden toegepast op de laag.
 
-SLD's met layout voor meerdere lagen moet je eerst opsplitsen. Dit met een texteditor.  
+SLD's met layout voor meerdere lagen moet je eerst opsplitsen. Dit kan met een texteditor.  
  
 
 
