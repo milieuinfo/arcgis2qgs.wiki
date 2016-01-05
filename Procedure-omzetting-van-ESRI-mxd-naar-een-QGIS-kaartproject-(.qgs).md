@@ -44,7 +44,7 @@ Opmerking over SLD-bestanden
 
 Als je beschikt over een SLD bestand voor je layout, bijvoorbeeld voor de layout van WMS'en in geoserver, kan je die ook gebruiken om de layout van een laag toe te wijzen.
 
-Rechtsklik op de laag > Selecteer Eigenschappen > Stijl > Links onderaan klik op de knop **Stijl** > Stijl Laden
+**Rechtsklik op de laag > Selecteer Eigenschappen > Stijl > Links onderaan klik op de knop Stijl > Stijl Laden**
 
 Kies als type legende-bestand SLD en kies de .sld van je laag. De layout van de laag zal worden toegepast op de laag.
 
